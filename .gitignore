@@ -22,3 +22,15 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+frontend/.env
+frontend/.env.local
+frontend/node_modules
+
+backend/.env
+backend/.env.local
+backend/venv
+backend/venv_new
+
+.venv
+.venv-1
